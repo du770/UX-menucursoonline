@@ -1,0 +1,85 @@
+.App {
+  display: flex;
+}
+
+.sidebar {
+  width: 200px;
+  background: #111525;
+  min-height: 100vh;
+}
+
+.menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu li {
+  margin: 24px 0;
+}
+
+.menu a,
+.menu-btn {
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 1.3em;
+  transition: color 0.2s;
+}
+
+.menu a:hover,
+.menu-btn:hover {
+  color: #ffb347;
+}
+
+.menu-btn {
+  background: none;
+  border: none;
+  color: #f1f4ff;
+  font-weight: bold;
+  cursor: pointer;
+  font-size: 1.3em;
+  padding: 0;
+  text-align: left;
+  outline: none;
+}
+
+.submenu {
+  background: #23294a;
+  border-radius: 8px;
+  margin-top: 12px;
+  padding: 16px 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+  list-style: none;
+}
+
+.submenu > li {
+  margin-bottom: 18px;
+}
+
+.submenu strong {
+  color: #ffb347;
+  font-size: 1.1em;
+  display: block;
+  margin-bottom: 6px;
+  letter-spacing: 1px;
+}
+
+.submenu ul {
+  list-style: disc inside;
+  margin-left: 18px;
+  margin-top: 4px;
+  padding-left: 0;
+}
+
+.submenu ul li {
+  color: #f1f4ff;
+  font-size: 1em;
+  margin-bottom: 4px;
+  padding-left: 2px;
+  transition: color 0.2s;
+}
+
+.submenu ul li:hover {
+  color: #ffb347;
+}
